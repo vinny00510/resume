@@ -1,43 +1,21 @@
-# Vinicius Alvarez Curriculo
+# Currículo digital | Vinicius Alvarez
 
-Portfolio espacial interativo, responsivo e pronto para GitHub Pages.
+Site estático com animações leves, responsivo e pronto para GitHub Pages.
 
-## Estrutura
-- `index.html`: estrutura do site.
-- `style.css`: visual, responsividade, planetas e animacoes.
-- `data.js`: experiencias, habilidades, projetos, formacao e certificacoes.
-- `app.js`: renderizacao, navegacao, estrelas e interacoes.
+## Instalação no GitHub
+1. Faça backup dos arquivos atuais do repositório `vinny00510/resume`.
+2. Envie `index.html`, `style.css`, `app.js` e `Profile_Vinicius.pdf` para a raiz da branch `main`, substituindo os três arquivos existentes.
+3. Confirme em Settings > Pages que a publicação usa `main` e `/ (root)`.
+4. Abra https://vinny00510.github.io/resume/ após o deploy.
 
-## Como personalizar
-Edite `data.js`. Para incluir um projeto, copie um objeto dentro de `projects`:
+O `data.js` antigo pode permanecer, mas não é utilizado pela nova versão.
 
-```js
-{
-  name: "Novo projeto",
-  status: "Desenvolvimento",
-  description: "Descricao do projeto.",
-  technologies: ["Python", "IA"]
-}
-```
+## Editar
+- Conteúdo: `index.html`
+- Visual e animações: `style.css`
+- Menu e efeitos de entrada: `app.js`
 
-## Publicar no GitHub Pages
-1. Extraia o ZIP.
-2. Envie o conteudo da pasta para a raiz do repositorio `vinny00510/resume`.
-3. No GitHub, abra Settings > Pages.
-4. Em Source, selecione Deploy from a branch.
-5. Selecione `main` e `/ (root)`, depois Save.
-6. O endereco publicado sera o mesmo GitHub Pages do repositorio.
-
-## Observacao
-Revise datas, cargos, formacao e certificacoes em `data.js` antes da publicacao.
-
-## Estrutura sem pastas
-Todos os arquivos ficam diretamente na raiz do repositorio:
-
-```text
-index.html
-style.css
-app.js
-data.js
-README.md
-```
+## Notas
+- Experiências, formação, idiomas, certificações e contato foram extraídos do PDF fornecido.
+- Projetos são descritos a partir das informações compartilhadas pelo usuário, sem métricas inventadas.
+- O PDF original é disponibilizado para download. Revise os dados pessoais antes de publicar em repositório público.
